@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agência Criativa Web</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+  <!-- Cabeçalho -->
+  <header class="header">
+    <div class="header__logo">Agência Criativa Web</div>
+    <nav>
+      <ul class="header__nav">
+        <li><a href="#home" class="header__link">Home</a></li>
+        <li><a href="#sobre" class="header__link">Sobre Nós</a></li>
+        <li><a href="#servicos" class="header__link">Serviços</a></li>
+        <li><a href="#depoimentos" class="header__link">Depoimentos</a></li>
+        <li><a href="#contato" class="header__link">Contato</a></li>
+      </ul>
+      <div class="header__menu-toggle">&#9776;</div>
+    </nav>
+  </header>
+
+  <!-- Banner -->
+  <section id="home" class="banner">
+    <h1 class="banner__title">Bem-vindo à Agência Criativa Web</h1>
+    <p class="banner__subtitle">Transformamos ideias em experiências digitais únicas e memoráveis.</p>
+    <img src="R-removebg-preview.png" alt="Banner Agência" class="banner__img"
+      srcset="R-removebg-preview.png 480w, R-removebg-preview.png 768w, R-removebg-preview.png 1200w"
+      sizes="(max-width: 768px) 100vw, 50vw">
+  </section>
+
+  <!-- Sobre Nós -->
+  <section id="sobre" class="about u-container">
+    <h2 class="u-title">Sobre Nós</h2>
+    <p class="about__text">
+      Somos uma agência apaixonada por inovação e criatividade.
+      Nosso objetivo é ajudar marcas a se destacarem no mundo digital
+      com soluções modernas e personalizadas.
+    </p>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="services u-container">
+    <h2 class="u-title">Serviços</h2>
+    <div class="services__grid">
+      <div class="services__item">🎨 Design Gráfico</div>
+      <div class="services__item">💻 Desenvolvimento Web</div>
+      <div class="services__item">🚀 Branding</div>
+      <div class="services__item">📱 UX/UI Design</div>
+      <div class="services__item">📈 Marketing Digital</div>
+      <div class="services__item">🛒 E-commerce</div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section id="depoimentos" class="testimonials u-container">
+    <h2 class="u-title">Depoimentos</h2>
+    <div class="testimonials__item">
+      <p>"A Agência Criativa Web transformou nossa marca em algo incrível. Recomendo!"</p>
+      <span>- RENATO ARAGÃO</span>
+    </div>
+    <div class="testimonials__item">
+      <p>"Profissionais criativos e comprometidos. O site ficou perfeito!"</p>
+      <span>- RENATA ARAGÃ</span>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="contact">
+    <h2 class="u-title">Contato</h2>
+    <p class="contact__info">📍 Rua Exemplo, 123 - Balneário Camboriú, SC</p>
+    <p class="contact__info">📞 (47) 99999-9999</p>
+    <p class="contact__info">✉️ contato@agenciacriativaweb.com</p>
+
+    <form class="contact__form">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" class="contact__input" required>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" class="contact__input" required>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" class="contact__textarea" required></textarea>
+
+      <button type="submit" class="u-btn">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <p>&copy; 2025 Agência Criativa Web - Todos os direitos reservados</p>
+  </footer>
+</body>
+<script src="script.js"></script>
+
+</html>

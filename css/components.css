@@ -1,0 +1,39 @@
+/* Utilitários */
+.u-container {
+  padding: 4rem 2rem;
+}
+
+.u-title {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  color: #0072ff;
+}
+
+.u-btn {
+  padding: 0.8rem;
+  font-size: 1rem;
+  background: #0072ff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.u-btn:hover {
+  background: #005bb5;
+}
+
+/* Formulários */
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 500px;
+}
+
+.contact__input,
+.contact__textarea {
+  padding: 0.8rem;
+  font-size: 1rem;
+}
