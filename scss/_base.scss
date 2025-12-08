@@ -1,0 +1,16 @@
+// Reset e estilos base
+@use 'components';
+@use 'variaveis';
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: variaveis.$fonte-principal;
+  color: variaveis.$cor-texto;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+}
+

@@ -1,0 +1,68 @@
+// Banner
+@use 'variaveis';
+
+.banner {
+  text-align: center;
+  padding: 5vh 2rem;
+  background: linear-gradient(to right, variaveis.$cor-gradiente-inicio, variaveis.$cor-gradiente-fim);
+  color: #fff;
+
+  &__img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 2rem;
+  }
+}
+
+// Serviços
+.services {
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+  }
+
+  &__item {
+    background: #fff;
+    padding: 2rem;
+    border-radius: variaveis.$raio-borda;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    font-size: 1.2rem;
+  }
+}
+
+// Depoimentos
+.testimonials {
+  &__item {
+    background: #fff;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border-left: 4px solid variaveis.$cor-primaria;
+  }
+}
+
+// Contato
+.contact {
+  display: flex;
+  flex-direction: column;   
+  align-items: center;     
+  justify-content: center;  
+  text-align: center;       
+  min-height: 80vh;       
+  padding: 4rem 2rem;
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    max-width: 500px;
+  }
+
+  &__input,
+  &__textarea {
+    padding: 0.8rem;
+    font-size: 1rem;
+  }
+}

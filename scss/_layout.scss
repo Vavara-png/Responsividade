@@ -1,0 +1,64 @@
+@use 'variaveis';
+@use 'mixins';
+
+.header {
+  &__nav {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+
+    @include mixins.respond-to(tablet) {
+      display: none;
+      flex-direction: column;
+      background: variaveis.$cor-header;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      width: 100%;
+      padding: 1rem;
+    }
+
+    &--active {
+      @include mixins.respond-to(tablet) {
+        display: flex;
+      }
+    }
+  }
+
+  &__link {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    border-radius: variaveis.$raio-borda;
+    background: variaveis.$cor-primaria;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.3s ease;
+
+    &:hover {
+      background: darken(variaveis.$cor-primaria, 10%);
+      color: #000;
+    }
+  }
+
+  &__menu-toggle {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+
+    @include mixins.respond-to(tablet) {
+      display: block;
+    }
+  }
+}
+
+
+// Rodapé
+.footer {
+  text-align: center;
+  padding: 2rem;
+  background: variaveis.$cor-footer;
+  color: variaveis.$cor-footer-text;
+}
+
+

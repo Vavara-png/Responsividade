@@ -2,15 +2,16 @@ document.addEventListener("DOMContentLoaded", () => {
   const toggle = document.querySelector(".header__menu-toggle");
   const menu = document.querySelector(".header__nav");
 
-  // Função que verifica se está em modo mobile/tablet
-  function checkScreen() {
+  // Adiciona o evento uma única vez
+  toggle.addEventListener("click", () => {
     if (window.innerWidth <= 768) {
-      // Ativa o evento de clique no hambúrguer
-      toggle.addEventListener("click", () => {
-        menu.classList.toggle("header__nav--active");
-      });
-    } else {
-      // Remove o menu ativo e garante que o hambúrguer não apareça em desktop
+      menu.classList.toggle("header__nav--active");
+    }
+  });
+
+  // Remove o menu ativo quando voltar para desktop
+  function checkScreen() {
+    if (window.innerWidth > 768) {
       menu.classList.remove("header__nav--active");
     }
   }
@@ -18,6 +19,6 @@ document.addEventListener("DOMContentLoaded", () => {
   // Executa ao carregar
   checkScreen();
 
-  // Executa ao redimensionar a tela
+  // Executa ao redimensionar
   window.addEventListener("resize", checkScreen);
 });
